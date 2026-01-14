@@ -1,0 +1,6 @@
+# Dataset - do not push
+HaGRID_data/
+
+# Python cache
+__pycache__/
+*.pyc
